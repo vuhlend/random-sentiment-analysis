@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+nltk
+Sastrawi
+transformers
+torch
+ipykernel
+scikit-learn
+nbformat
